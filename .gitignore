@@ -1,0 +1,12 @@
+# Variáveis de ambiente — NUNCA subir para o GitHub
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+venv/
+.venv/
+
+# OS
+.DS_Store
