@@ -16,7 +16,7 @@ perguntas_bp = Blueprint("perguntas", __name__)
 @perguntas_bp.route("/perguntar", methods=["POST"])
 def perguntar():
     """
-    Recebe uma pergunta em JSON e retorna a resposta do Claude.
+    Recebe uma pergunta em JSON e retorna a resposta do Gemini.
 
     Body esperado:
         {
@@ -27,7 +27,7 @@ def perguntar():
         {
             "pergunta": "Qual é a capital do Brasil?",
             "resposta": "A capital do Brasil é Brasília.",
-            "modelo": "claude-sonnet-4-20250514"
+            "modelo": "gemini-2.0-flash"
         }
     """
     # Pega o JSON enviado na requisição
@@ -40,7 +40,7 @@ def perguntar():
 
     pergunta = dados["pergunta"].strip()
 
-    # Chama o serviço que se comunica com a API do Claude
+    # Chama o serviço que se comunica com a API do Gemini
     resultado = obter_resposta(pergunta)
 
     # Se houve erro na chamada à API, retorna erro 500
