@@ -36,7 +36,7 @@ api-llm/
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com/seu-usuario/api-llm.git
+git clone https://github.com/CaioBlanco/api-llm.git
 cd api-llm
 ```
 
