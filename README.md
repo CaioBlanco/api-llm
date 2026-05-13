@@ -106,4 +106,4 @@ curl -X POST http://localhost:5000/perguntar \
 
 ## 👤 Autor
 
-Feito por **[Seu Nome]** — [LinkedIn](https://linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
+Feito por **Caio Blanco Schaidhauer** — [LinkedIn](https://www.linkedin.com/in/caio-blanco-501267253/) · [GitHub](https://github.com/CaioBlanco)
